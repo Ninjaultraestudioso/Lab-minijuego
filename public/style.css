@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.contenedor {
+  background: #2a2a40;
+  padding: 30px;
+  border-radius: 10px;
+  width: 480px;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+  width: 70%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 5px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+.oculto {
+  display: none;
+}
+
+#opciones button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  background: #3b3b58;
+}
+
+#opciones button:hover {
+  background: #50507a;
+}
+
+#listaResultados {
+  list-style: none;
+  padding: 0;
+}
+
+#listaResultados li {
+  padding: 6px;
+  margin: 4px 0;
+  border-radius: 5px;
+  background: #3b3b58;
+}
+
+.ganador {
+  background: #4caf50 !important;
+  font-weight: bold;
+}
+
+.detalle {
+  font-size: 13px;
+  margin-top: 8px;
+  color: #ccc;
+  text-align: left;
+}
+
+.detalle p {
+  margin: 4px 0;
+}
